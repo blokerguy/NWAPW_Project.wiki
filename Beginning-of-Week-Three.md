@@ -1,0 +1,1 @@
+With some direction, the Build of the game now has a functioning boss fight with an intro and simple AI. The boss cannot take damage at this time, but it will be implemented soon. The level has a finalized design and the design has been fairly intuitive (according to observations of where the players move during testing)
