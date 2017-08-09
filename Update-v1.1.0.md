@@ -1,7 +1,7 @@
 <a href="http://imgur.com/TLl2BTu"><img src="http://i.imgur.com/TLl2BTu.png" title="source: imgur.com" /></a>  
 # Update 1.1.0
 
-****Bug Fixes & New in 1.1.0****
+****Bug Fixes & New in v1.1.0****
 * Fixed Globbor Animations
 * Player now takes damage from the Globbor boss and projectiles
 * Globbor boss now takes damage
@@ -13,7 +13,7 @@
 * Player hearts may not accurately represent the amount of health the player has
 * Globbor minions rarely follow the player
 
-****Coming in 1.1.1****
+****Coming in v1.1.1****
 * Globbor minions will follow player
 * Player hearts will become more accurate
 * Sounds MAY or may NOT be added
