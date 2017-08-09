@@ -1,9 +1,22 @@
-Welcome to the NWAPW_Project wiki!
+Welcome to the BITQuest wiki!
 
-What has been done thus far:
+**Completed**
+* Basic enemy AI
+* Player controls
+* Animations
+* Attacks
+* Sprite sheets
+* Boss animations
+* Demo Level Design
+* Speed power-up
+* Health recovery
+* Start and Game Over screens
+* Boss AI and attacks
 
-Basic enemy AI, Player controls, Animations, Attacks, Sprite sheets, Boss animations, Demo Level Design, Speed power-up, Health recovery, Start and Game Over screens
 
-To do:
+**To Do**
+* Remove 'Debug.Log' returns
+* Update boss animation triggers
+* Add SFX
 
-Boss AI and attacks, Fix enemy drops / combine enemy scripts, Remove Debug.Log returns
+_**-The BITQuest Team**_
