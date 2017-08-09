@@ -24,3 +24,5 @@
 <a href="http://imgur.com/vxy7mIQ"><img src="http://i.imgur.com/vxy7mIQ.png" title="source: imgur.com"  /></a>  
 <a href="http://imgur.com/bBwbQK2"><img src="http://i.imgur.com/bBwbQK2.png" title="source: imgur.com" /></a>  
 <a href="http://imgur.com/y7GYyb3"><img src="http://i.imgur.com/y7GYyb3.png" title="source: imgur.com" /></a>
+  
+  _**-The BITQuest Team**_
