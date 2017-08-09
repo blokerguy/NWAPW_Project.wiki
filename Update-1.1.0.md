@@ -1,5 +1,5 @@
 <a href="http://imgur.com/TLl2BTu"><img src="http://i.imgur.com/TLl2BTu.png" title="source: imgur.com" /></a>  
-# Version 1.1.0
+# Update 1.1.0
 
 ****Bug Fixes & New in 1.1.0****
 * Fixed Globbor Animations
